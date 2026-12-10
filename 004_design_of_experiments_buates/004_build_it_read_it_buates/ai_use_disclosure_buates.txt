@@ -1,0 +1,29 @@
+AI USE DISCLOSURE
+
+Course:CHEM 13 (Lecture)  
+Assignment: Asynchronous Activity No. 4 — Build It, Read It
+Student Name: GIEMHEL A. BUATES
+
+1. AI TOOLS USED
+
+Tools: ChatGPT (OpenAI), Claude, and QuillBot.
+
+The statistical analyses were performed using the DOE Workbench application.
+
+2. SPECIFIC APPLICATIONS
+
+I used Claude to help create the editable PowerPoint template, including its overall layout, design, and tables for the ANOVA and fit sections. The design was based on the suggested template in the instruction PDF and my preferred presentation style and color theme. I then used this template to organize and present the required data, results, and my interpretations for the activity.
+
+I used both Claude and ChatGPT for guidance in navigating the DOE Workbench application. They helped me understand the step-by-step procedures, follow the instructions, and clarify parts of the provided instructions and Appendix that I initially found confusing.
+
+I used the AI tools, along with QuillBot, to improve the wording, grammar, and clarity of my interpretations and conclusions. The worked examples in the instruction PDF and the guides provided in the Appendix served as my primary references in developing my own interpretations and conclusions based on the analysis results.
+
+I also used these tools to explain statistical and chemical concepts that I found difficult to understand so that I could better interpret the results, identify areas that needed correction, and improve my understanding of the activity.
+
+3. INDEPENDENT VERIFICATION AND ETHICAL COMPLIANCE
+
+Although I used AI tools for guidance, clarification, and writing assistance, I made an effort to review and understand the information before incorporating it into my final output. I personally worked through the DOE Workbench procedures using the provided tutorial and instructions in the PDF, including troubleshooting issues I encountered along the way.
+
+I developed my interpretations and conclusions based on my understanding of the results, the worked examples, and the guides provided in the course learning materials. The AI tools mainly assisted me in preparing the PowerPoint template, clarifying confusing instructions and concepts, and improving the presentation of my written explanations. They served as supplementary tools rather than replacements for my own work and understanding.
+
+I acknowledge my responsibility for reviewing the submitted work and take full responsibility for its final content, including the accuracy of the analyses, interpretations, and conclusions.
